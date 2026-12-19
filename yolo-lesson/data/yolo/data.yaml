@@ -1,0 +1,7 @@
+path: D:\JTK(AI)\project\yolo-lesson\data\yolo
+train: images/train
+val: images/val
+names:
+  0: 사람
+  1: 고양이
+  2: 강아지

@@ -1,0 +1,35 @@
+# Python 가상환경
+.venv/
+.venv-train/
+.venv-train-linux/
+venv/
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# 환경 변수 및 인증 정보
+.env
+.env.*
+!.env.example
+.aws/
+
+# IDE 설정
+.idea/
+.vscode/
+
+# Airflow 실행 파일 및 로그
+airflow_home/logs/
+airflow_home/airflow.db*
+airflow_home/airflow.cfg
+airflow_home/*.pid
+airflow_home/simple_auth_manager_passwords.json.generated
+
+# YOLO 학습 결과
+runs/
+*.pt
+*.onnx
+
+# 임시 파일
+*.log

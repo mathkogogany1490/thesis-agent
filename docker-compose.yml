@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      MODEL_PATH: /model/best.pt
+    volumes:
+      - ${HOST_MODEL_PATH}:/model/best.pt:ro
+  frontend:
+    build: ./frontend
+  proxy:
+    build: ./proxy
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+      - frontend
