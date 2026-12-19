@@ -1,0 +1,16 @@
+services:
+  jenkins:
+    build: .
+    container_name: yolo-jenkins
+    ports:
+      - "9090:8080"
+      - "50000:50000"
+    group_add:
+      - "109"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /opt/yolo:/opt/yolo
+      - /var/run/docker.sock:/var/run/docker.sock
+
+volumes:
+  jenkins_home:
