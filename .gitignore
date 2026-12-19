@@ -33,3 +33,4 @@ runs/
 
 # 임시 파일
 *.log
+/yolo-lesson/
